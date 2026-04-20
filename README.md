@@ -2,22 +2,9 @@
 
 💻 **Final-Year Software Engineering Student** @ Concordia University  
 ☁️ **Microsoft Certified:** [AZ-900](https://learn.microsoft.com/api/credentials/share/en-us/KaoutarELAZZAB-6161/DB23816CA2E7DA95?sharingId=CC7B5EA860C140D9) · [SC-900](https://learn.microsoft.com/api/credentials/share/en-us/KaoutarELAZZAB-6161/B1DF8E6C53291B96?sharingId=CC7B5EA860C140D9) · [AI-900](https://learn.microsoft.com/api/credentials/share/en-us/KaoutarELAZZAB-6161/25814988FD64FDAA?sharingId=CC7B5EA860C140D9)  
-🛡️ **Aspiring Cloud Security & Software Reliability**
+🛡️ ** Focus : Cybersecurity & Defensive Automation · Attack detection, mitigation, & response · Self-protecting cloud systems **
 
-
-### What I'm Building
-
-🧠 **ScribePilot (Capstone)** — AI-powered secure coding assistant focused on **privacy**, **policy-driven compliance**, and **developer safety**
-
-
-### Focus
-
-🛡️ Cybersecurity & Defensive Automation · 🤖 Automating attack detection, mitigation, and response · ☁️ Self-protecting cloud systems
-
-
-### Minsdset 
-
-I build, learn, and evolve ; growing my wings a little more with every challenge 🪽
+> I build, learn, and evolve ; growing my wings a little more with every challenge 🪽
 
 ---
 
